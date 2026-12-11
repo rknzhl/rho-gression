@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phase-reg"
+version = "0.1.0"
+description = "Phase estimation for quasiperiodic signals"
+requires-python = ">=3.9,<3.13"
+dependencies = [
+    "numpy==1.26.4",
+    "scipy==1.13.1",
+    "pandas==2.3.3",
+    "matplotlib==3.9.4",
+    "pillow==11.3.0",
+    "threadpoolctl==3.7.0",
+    "ipython==8.18.1",
+    "ipykernel==6.31.0",
+    "matplotlib-inline==0.2.2",
+    "jupyter-client==8.6.3",
+    "jupyter-core==5.8.1",
+    "traitlets==5.15.1",
+]
+
+[tool.setuptools]
+packages = ["phase_reg", "phase_reg.fourier"]

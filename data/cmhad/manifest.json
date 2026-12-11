@@ -1,0 +1,1066 @@
+{
+  "dataset": "C-MHAD",
+  "application": "SmartTV/TVGestureApplication",
+  "public_share_url": "https://utdallas.app.box.com/s/4zwus5h4khsxpullnm45o59xlfpba6a0",
+  "selection": "CSV accelerometer trials and XLSX action-interval labels only; no videos, XLS duplicates, or transitions",
+  "downloaded_at_utc": "2026-11-13T13:28:19.702902+00:00",
+  "files": [
+    {
+      "relative_path": "smart_tv/Subject1/ActionOfInterestTVSubject1.xlsx",
+      "subject": "Subject1",
+      "box_file_id": 580639909032,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_580639909032",
+      "bytes": 9747,
+      "sha256": "51e847d8b1db49a4302c83c51dedb0562c65ee84949cc4129bf1bbb5b3751749"
+    },
+    {
+      "relative_path": "smart_tv/Subject1/inertial_sub1_tv1.csv",
+      "subject": "Subject1",
+      "box_file_id": 611885846756,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611885846756",
+      "bytes": 511276,
+      "sha256": "b9749738bb480963be93f1b0419288bc7acf053ddcede23765afa2a452bc34c8"
+    },
+    {
+      "relative_path": "smart_tv/Subject1/inertial_sub1_tv10.csv",
+      "subject": "Subject1",
+      "box_file_id": 611869521516,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611869521516",
+      "bytes": 504655,
+      "sha256": "9bcfe2c20adb7e5debbfd7f1ee283a128bd67b986f46b407aec45754174013d8"
+    },
+    {
+      "relative_path": "smart_tv/Subject1/inertial_sub1_tv2.csv",
+      "subject": "Subject1",
+      "box_file_id": 611887681337,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887681337",
+      "bytes": 507049,
+      "sha256": "25584465ec80a3320c053f3d3cc44fc838677d4c32775191f7ea64a46f491ca9"
+    },
+    {
+      "relative_path": "smart_tv/Subject1/inertial_sub1_tv3.csv",
+      "subject": "Subject1",
+      "box_file_id": 611887518477,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887518477",
+      "bytes": 505384,
+      "sha256": "a6ddfc87a8ec3a6b5829eed2c68c91fc91d7b15e23e967f31560f626f86c9062"
+    },
+    {
+      "relative_path": "smart_tv/Subject1/inertial_sub1_tv4.csv",
+      "subject": "Subject1",
+      "box_file_id": 611887830782,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887830782",
+      "bytes": 505744,
+      "sha256": "8bed6355b7a696213c1ebd1633092f95b03a9ec349b27ed535978c164c66cff3"
+    },
+    {
+      "relative_path": "smart_tv/Subject1/inertial_sub1_tv5.csv",
+      "subject": "Subject1",
+      "box_file_id": 611886200049,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611886200049",
+      "bytes": 506475,
+      "sha256": "cfb1041dc9429d60a232cc1ce09161fb1518625ac88ef8dc6a8f567d6a4963e3"
+    },
+    {
+      "relative_path": "smart_tv/Subject1/inertial_sub1_tv6.csv",
+      "subject": "Subject1",
+      "box_file_id": 611887803349,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887803349",
+      "bytes": 505404,
+      "sha256": "62564bf5fb8654da3207b9744dac208e01580ddd69f915923a916b6acfae9904"
+    },
+    {
+      "relative_path": "smart_tv/Subject1/inertial_sub1_tv7.csv",
+      "subject": "Subject1",
+      "box_file_id": 611889207549,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611889207549",
+      "bytes": 505090,
+      "sha256": "418ebad35920ee4d04e0fa8853e3b427bcb078b2bde9f1f3c4ce1c59e518d996"
+    },
+    {
+      "relative_path": "smart_tv/Subject1/inertial_sub1_tv8.csv",
+      "subject": "Subject1",
+      "box_file_id": 611887507831,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887507831",
+      "bytes": 505612,
+      "sha256": "dfc596b87faa5ab1f8b8f38668d2b128e6e63d8bf3df90b2adf8b293da45e387"
+    },
+    {
+      "relative_path": "smart_tv/Subject1/inertial_sub1_tv9.csv",
+      "subject": "Subject1",
+      "box_file_id": 611869604486,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611869604486",
+      "bytes": 505055,
+      "sha256": "0cc9ad1b411a98a46eda5a3490ab6d053d86483d68c65017e4c212ce5becf8bc"
+    },
+    {
+      "relative_path": "smart_tv/Subject10/ActionOfInterestTVSubject10.xlsx",
+      "subject": "Subject10",
+      "box_file_id": 580648872629,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_580648872629",
+      "bytes": 11704,
+      "sha256": "0c98e6ebf154681118db3b582831cecdda4152573ebed720d3c4b73890565599"
+    },
+    {
+      "relative_path": "smart_tv/Subject10/inertial_sub10_tv1.csv",
+      "subject": "Subject10",
+      "box_file_id": 611889064706,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611889064706",
+      "bytes": 505720,
+      "sha256": "4bcd738e341c7a4ef6c127effe7e94d7fc9e749fefde911e59fa4be2cde2e997"
+    },
+    {
+      "relative_path": "smart_tv/Subject10/inertial_sub10_tv10.csv",
+      "subject": "Subject10",
+      "box_file_id": 611869904285,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611869904285",
+      "bytes": 748970,
+      "sha256": "b49559a3b788e5cba0c27798c4f6cfe40095258c5eb2241b31616d0d011a5083"
+    },
+    {
+      "relative_path": "smart_tv/Subject10/inertial_sub10_tv2.csv",
+      "subject": "Subject10",
+      "box_file_id": 611872824335,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611872824335",
+      "bytes": 505826,
+      "sha256": "61b3046acd68fa527c739e1e3c6147399f669410114e8227a8ed2210b6d541c3"
+    },
+    {
+      "relative_path": "smart_tv/Subject10/inertial_sub10_tv3.csv",
+      "subject": "Subject10",
+      "box_file_id": 611888593554,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888593554",
+      "bytes": 505189,
+      "sha256": "945f5e9d34d3c9ce543fe9201e6f933181b8270509cd7a85cab407c2a90bf817"
+    },
+    {
+      "relative_path": "smart_tv/Subject10/inertial_sub10_tv4.csv",
+      "subject": "Subject10",
+      "box_file_id": 611888138029,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888138029",
+      "bytes": 505841,
+      "sha256": "edc5e2826eb5ebfceba5de25184038cf6f4d12961cf39c915ad7f7eb1c12f771"
+    },
+    {
+      "relative_path": "smart_tv/Subject10/inertial_sub10_tv5.csv",
+      "subject": "Subject10",
+      "box_file_id": 611888193008,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888193008",
+      "bytes": 505468,
+      "sha256": "87564ff82aad3831f05e6c177e457638bf5cdc7efd15c5daec351fc57ba1c51c"
+    },
+    {
+      "relative_path": "smart_tv/Subject10/inertial_sub10_tv6.csv",
+      "subject": "Subject10",
+      "box_file_id": 611888524244,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888524244",
+      "bytes": 504098,
+      "sha256": "2239d267ba60a16013e7a538c15dc3b37c1900de540eb2d64daf555e5c7f56fc"
+    },
+    {
+      "relative_path": "smart_tv/Subject10/inertial_sub10_tv7.csv",
+      "subject": "Subject10",
+      "box_file_id": 611888118271,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888118271",
+      "bytes": 505562,
+      "sha256": "4754f72a6722448e27c77c6ba021ac5a715d9bdbcd7c24e52b26c3b562e9f453"
+    },
+    {
+      "relative_path": "smart_tv/Subject10/inertial_sub10_tv8.csv",
+      "subject": "Subject10",
+      "box_file_id": 611886631556,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611886631556",
+      "bytes": 505026,
+      "sha256": "f17e6af2aa203da83ec742f96060ae59d12f6aa6874e69c382b4a56b317c57ae"
+    },
+    {
+      "relative_path": "smart_tv/Subject10/inertial_sub10_tv9.csv",
+      "subject": "Subject10",
+      "box_file_id": 611886020743,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611886020743",
+      "bytes": 505173,
+      "sha256": "fa485e63ea54d06c3d635f478c3d541ae1979b62f487a20a89878e717a83ef4d"
+    },
+    {
+      "relative_path": "smart_tv/Subject11/ActionOfInterestTVSubject11.xlsx",
+      "subject": "Subject11",
+      "box_file_id": 580674980509,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_580674980509",
+      "bytes": 10066,
+      "sha256": "003e48a4b549652254dceb0f12bb0ee4eb4277eff37974c5d464a7b8aac1ecf2"
+    },
+    {
+      "relative_path": "smart_tv/Subject11/inertial_sub11_tv1.csv",
+      "subject": "Subject11",
+      "box_file_id": 611799068486,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611799068486",
+      "bytes": 748603,
+      "sha256": "5f347bca528a0af47b208f3303c870ca89d2353200902c959c759d62e3dd65c7"
+    },
+    {
+      "relative_path": "smart_tv/Subject11/inertial_sub11_tv10.csv",
+      "subject": "Subject11",
+      "box_file_id": 611799245106,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611799245106",
+      "bytes": 749094,
+      "sha256": "13b0ae91aad2c4d2b96412fe58932e29ad0647a835c0edb7b5c1cf8bb2ac9b2d"
+    },
+    {
+      "relative_path": "smart_tv/Subject11/inertial_sub11_tv2.csv",
+      "subject": "Subject11",
+      "box_file_id": 611788190001,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611788190001",
+      "bytes": 749158,
+      "sha256": "f3e6a35ecaf8dd73e79523290f4477462704824afd59045674bb4e1be58e463b"
+    },
+    {
+      "relative_path": "smart_tv/Subject11/inertial_sub11_tv3.csv",
+      "subject": "Subject11",
+      "box_file_id": 611798894778,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611798894778",
+      "bytes": 748755,
+      "sha256": "2eaf99aaf29133d17d7c5ef0dce9d972eb2f2cda515ba8fb46d8dbe43cd112a5"
+    },
+    {
+      "relative_path": "smart_tv/Subject11/inertial_sub11_tv4.csv",
+      "subject": "Subject11",
+      "box_file_id": 611790122911,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611790122911",
+      "bytes": 747760,
+      "sha256": "470dbcf7401085d6fc6cb6dfbdbed005d24940aa852270dabcfea9ec5d7b7dd8"
+    },
+    {
+      "relative_path": "smart_tv/Subject11/inertial_sub11_tv5.csv",
+      "subject": "Subject11",
+      "box_file_id": 611785264163,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611785264163",
+      "bytes": 746626,
+      "sha256": "1030d5a52a8954ae10c6c3c138b909b9702076d8f631a2f74a776da82bd3a882"
+    },
+    {
+      "relative_path": "smart_tv/Subject11/inertial_sub11_tv6.csv",
+      "subject": "Subject11",
+      "box_file_id": 611814844243,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611814844243",
+      "bytes": 747761,
+      "sha256": "b18a3e3b071748b2d6175d92682fd34de5a04952eb596b7ee2f1959cdece8535"
+    },
+    {
+      "relative_path": "smart_tv/Subject11/inertial_sub11_tv7.csv",
+      "subject": "Subject11",
+      "box_file_id": 611813112519,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611813112519",
+      "bytes": 747509,
+      "sha256": "2416600c39da719dd380db0ae7f1e29f94c3fdb13af76c07eb9b9f5cd4bcd9da"
+    },
+    {
+      "relative_path": "smart_tv/Subject11/inertial_sub11_tv8.csv",
+      "subject": "Subject11",
+      "box_file_id": 611790267005,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611790267005",
+      "bytes": 747897,
+      "sha256": "12eee07a043eba247b97c8565d1abc0eee9e4d69ec89f1e3843210942fe672b0"
+    },
+    {
+      "relative_path": "smart_tv/Subject11/inertial_sub11_tv9.csv",
+      "subject": "Subject11",
+      "box_file_id": 611784942873,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611784942873",
+      "bytes": 748626,
+      "sha256": "3f524837a02ee1722f4d8aa3b255efe5a3959eb471fee42c2348e86af20f078c"
+    },
+    {
+      "relative_path": "smart_tv/Subject12/ActionOfInterestTVSubject12.xlsx",
+      "subject": "Subject12",
+      "box_file_id": 580643334564,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_580643334564",
+      "bytes": 9744,
+      "sha256": "c164c5676c2eea4fa0cf46e9b6c12e39f45158b45c98b78cde7133bbddd6517d"
+    },
+    {
+      "relative_path": "smart_tv/Subject12/inertial_sub12_tv1.csv",
+      "subject": "Subject12",
+      "box_file_id": 611886392145,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611886392145",
+      "bytes": 749946,
+      "sha256": "88b3034b046989e12a3bd0e6e69ef5db2f16f102d9adccd9d7515bc93e81c6ac"
+    },
+    {
+      "relative_path": "smart_tv/Subject12/inertial_sub12_tv10.csv",
+      "subject": "Subject12",
+      "box_file_id": 611888394375,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888394375",
+      "bytes": 505768,
+      "sha256": "81740f569f99c6b62c1daf396bf7f7b832f875eb8f23db13a6852588d7aa5623"
+    },
+    {
+      "relative_path": "smart_tv/Subject12/inertial_sub12_tv2.csv",
+      "subject": "Subject12",
+      "box_file_id": 611887626898,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887626898",
+      "bytes": 751034,
+      "sha256": "c8364b7f0156f92f90940895e2d980ffc68082952b96a678fc5677138bc96b85"
+    },
+    {
+      "relative_path": "smart_tv/Subject12/inertial_sub12_tv3.csv",
+      "subject": "Subject12",
+      "box_file_id": 611884649450,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611884649450",
+      "bytes": 750822,
+      "sha256": "a258968ba41c6e19a80520371565d0c89478f0a45cbe990914d88ec9bfab7842"
+    },
+    {
+      "relative_path": "smart_tv/Subject12/inertial_sub12_tv4.csv",
+      "subject": "Subject12",
+      "box_file_id": 611888365225,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888365225",
+      "bytes": 750737,
+      "sha256": "bdfddf93f0caf428b7e4fc170460c6a10c7bb6dcdf8296324eabf6ab254c8614"
+    },
+    {
+      "relative_path": "smart_tv/Subject12/inertial_sub12_tv5.csv",
+      "subject": "Subject12",
+      "box_file_id": 611888368243,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888368243",
+      "bytes": 749735,
+      "sha256": "a507ccc2d9c256f67228ef2df0bdb8e0a6b825a11ad5f77250dfb21f7c4506cd"
+    },
+    {
+      "relative_path": "smart_tv/Subject12/inertial_sub12_tv6.csv",
+      "subject": "Subject12",
+      "box_file_id": 611888461677,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888461677",
+      "bytes": 748976,
+      "sha256": "2abf651e3f623561f1cf725ff28208bde3125ed61b16e341252b17ff979168c3"
+    },
+    {
+      "relative_path": "smart_tv/Subject12/inertial_sub12_tv7.csv",
+      "subject": "Subject12",
+      "box_file_id": 611884440380,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611884440380",
+      "bytes": 748274,
+      "sha256": "f9cf274c95d75807369999e5bfee816a3d8d9b3f4439997f8df97a19d7c93f2e"
+    },
+    {
+      "relative_path": "smart_tv/Subject12/inertial_sub12_tv8.csv",
+      "subject": "Subject12",
+      "box_file_id": 611888923270,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888923270",
+      "bytes": 748542,
+      "sha256": "5e7b1430d9618bbe90752c642447a6927d432852c323584a57fec69b14fec302"
+    },
+    {
+      "relative_path": "smart_tv/Subject12/inertial_sub12_tv9.csv",
+      "subject": "Subject12",
+      "box_file_id": 611884437980,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611884437980",
+      "bytes": 505326,
+      "sha256": "20fb18a6cddb678976c1759244699d8c58158b07aff0d1d5436b3865d100c7cf"
+    },
+    {
+      "relative_path": "smart_tv/Subject2/ActionOfInterestTVSubject2.xlsx",
+      "subject": "Subject2",
+      "box_file_id": 580649905417,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_580649905417",
+      "bytes": 11494,
+      "sha256": "68f29fcd45ed503353964b959810f84e941c72786ef853d1c00c38175c8c5b09"
+    },
+    {
+      "relative_path": "smart_tv/Subject2/inertial_sub2_tv1.csv",
+      "subject": "Subject2",
+      "box_file_id": 611890025403,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611890025403",
+      "bytes": 507074,
+      "sha256": "9c5ceb6b39376fe46acb98238c7f167b5ad635480cff63256885e48d1892408c"
+    },
+    {
+      "relative_path": "smart_tv/Subject2/inertial_sub2_tv10.csv",
+      "subject": "Subject2",
+      "box_file_id": 611887630120,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887630120",
+      "bytes": 747208,
+      "sha256": "832cdd993fc9fc459d993226018aeed377e14cac18598faea34bc05c1078d99b"
+    },
+    {
+      "relative_path": "smart_tv/Subject2/inertial_sub2_tv2.csv",
+      "subject": "Subject2",
+      "box_file_id": 611890024203,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611890024203",
+      "bytes": 506668,
+      "sha256": "9d9fd462376fbfdf207c18637b5a7ec86d5aebb7e0fe197ba2aebbeee9467893"
+    },
+    {
+      "relative_path": "smart_tv/Subject2/inertial_sub2_tv3.csv",
+      "subject": "Subject2",
+      "box_file_id": 611887597443,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887597443",
+      "bytes": 747376,
+      "sha256": "1f5b13745b2454bf482486a498f3fe56148039e2f0a9f249767e319f020f23e8"
+    },
+    {
+      "relative_path": "smart_tv/Subject2/inertial_sub2_tv4.csv",
+      "subject": "Subject2",
+      "box_file_id": 611891580168,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611891580168",
+      "bytes": 747389,
+      "sha256": "4046e2b84c5e0493bbc00e780b23b41fbc79fef84d66a1c5c8056b78a6b4d75a"
+    },
+    {
+      "relative_path": "smart_tv/Subject2/inertial_sub2_tv5.csv",
+      "subject": "Subject2",
+      "box_file_id": 611888001699,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888001699",
+      "bytes": 746575,
+      "sha256": "56c6a2842c22afb2b95697deac90c9789fdf40f63997c8b127029cabc3881056"
+    },
+    {
+      "relative_path": "smart_tv/Subject2/inertial_sub2_tv6.csv",
+      "subject": "Subject2",
+      "box_file_id": 611887908133,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887908133",
+      "bytes": 745882,
+      "sha256": "31b4f8b7a15a15995fa4384a37451de1a12ae070df894ebc6edec302ec2c7c01"
+    },
+    {
+      "relative_path": "smart_tv/Subject2/inertial_sub2_tv7.csv",
+      "subject": "Subject2",
+      "box_file_id": 611889295149,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611889295149",
+      "bytes": 746855,
+      "sha256": "87436c726d81732aeac2e83accaf624e36db7cde1764af1b515314c6a94f98be"
+    },
+    {
+      "relative_path": "smart_tv/Subject2/inertial_sub2_tv8.csv",
+      "subject": "Subject2",
+      "box_file_id": 611885281197,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611885281197",
+      "bytes": 747356,
+      "sha256": "b6983a7aeb7f70cfae1f58a9a398b6b02d460f20dd5bfadbb20a45a23631bfc3"
+    },
+    {
+      "relative_path": "smart_tv/Subject2/inertial_sub2_tv9.csv",
+      "subject": "Subject2",
+      "box_file_id": 611887364864,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887364864",
+      "bytes": 745888,
+      "sha256": "419c3f01b02b1d49f0d15cf1fe53b12a81d2d0443f9d6f34d48727ef4a6ab727"
+    },
+    {
+      "relative_path": "smart_tv/Subject3/ActionOfInterestTVSubject3.xlsx",
+      "subject": "Subject3",
+      "box_file_id": 580678107408,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_580678107408",
+      "bytes": 11774,
+      "sha256": "f97697d56d3417622892ed68c2e3300489dc8ec560553828ec170a874e307997"
+    },
+    {
+      "relative_path": "smart_tv/Subject3/inertial_sub3_tv1.csv",
+      "subject": "Subject3",
+      "box_file_id": 611885622890,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611885622890",
+      "bytes": 505659,
+      "sha256": "85c5815749e0ea78363b68417c3c0d0bc99974b230c91d1a405fbd7568a71aaa"
+    },
+    {
+      "relative_path": "smart_tv/Subject3/inertial_sub3_tv10.csv",
+      "subject": "Subject3",
+      "box_file_id": 611886525207,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611886525207",
+      "bytes": 505903,
+      "sha256": "d61237414df4bf78f65cd62c0a4ba47c501a37b0e5f99ec37d70b07be91ef7f9"
+    },
+    {
+      "relative_path": "smart_tv/Subject3/inertial_sub3_tv2.csv",
+      "subject": "Subject3",
+      "box_file_id": 611887786782,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887786782",
+      "bytes": 505013,
+      "sha256": "f163f64c80a18d520d8f447c60527a80e16141ce31980a11fe79d108ef4820c8"
+    },
+    {
+      "relative_path": "smart_tv/Subject3/inertial_sub3_tv3.csv",
+      "subject": "Subject3",
+      "box_file_id": 611885393924,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611885393924",
+      "bytes": 503992,
+      "sha256": "c1b4c66821c6ff8209602ca449e38e15c25ab7b02d2b1d172af2f19d6c033f2f"
+    },
+    {
+      "relative_path": "smart_tv/Subject3/inertial_sub3_tv4.csv",
+      "subject": "Subject3",
+      "box_file_id": 611888185270,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888185270",
+      "bytes": 504582,
+      "sha256": "3b4d068b3f1d736dfcfbfcc3af9775ba46c191852be7104aefb473ceaae4c381"
+    },
+    {
+      "relative_path": "smart_tv/Subject3/inertial_sub3_tv5.csv",
+      "subject": "Subject3",
+      "box_file_id": 611870332915,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611870332915",
+      "bytes": 503603,
+      "sha256": "e77a4ee84eecc8145c2f71cd1589ee5e0a6b83ed5b2b692cdd1772d63ae9ff63"
+    },
+    {
+      "relative_path": "smart_tv/Subject3/inertial_sub3_tv6.csv",
+      "subject": "Subject3",
+      "box_file_id": 611885778214,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611885778214",
+      "bytes": 503607,
+      "sha256": "d97971f54051752927078aa0c737f60884e1403129bcf8dcaa8591c7bb4136bc"
+    },
+    {
+      "relative_path": "smart_tv/Subject3/inertial_sub3_tv7.csv",
+      "subject": "Subject3",
+      "box_file_id": 611885776292,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611885776292",
+      "bytes": 504701,
+      "sha256": "0860aa3d2eddf034683e0398d76d70dac013f545c12ff65e0b44ae02da3456df"
+    },
+    {
+      "relative_path": "smart_tv/Subject3/inertial_sub3_tv8.csv",
+      "subject": "Subject3",
+      "box_file_id": 611887981333,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887981333",
+      "bytes": 504603,
+      "sha256": "20f9d070f758115e1f56339deeb1d28b5081ef820423934fd1c129ffca8d50d0"
+    },
+    {
+      "relative_path": "smart_tv/Subject3/inertial_sub3_tv9.csv",
+      "subject": "Subject3",
+      "box_file_id": 611887909937,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887909937",
+      "bytes": 503950,
+      "sha256": "eb9941056261af92970a6712cb00730130cae1a70ef92c754b2af9827e438914"
+    },
+    {
+      "relative_path": "smart_tv/Subject4/ActionOfInterestTVSubject4.xlsx",
+      "subject": "Subject4",
+      "box_file_id": 580634234459,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_580634234459",
+      "bytes": 12080,
+      "sha256": "c030853b0cfb1d931d4a34020e77586ced940573277748a63713374da432db17"
+    },
+    {
+      "relative_path": "smart_tv/Subject4/inertial_sub4_tv1.csv",
+      "subject": "Subject4",
+      "box_file_id": 611892965550,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611892965550",
+      "bytes": 508015,
+      "sha256": "e26999cc83640e8669f6b11c46782c5c675f2454e84398a81aa041cda949af2b"
+    },
+    {
+      "relative_path": "smart_tv/Subject4/inertial_sub4_tv10.csv",
+      "subject": "Subject4",
+      "box_file_id": 611891921457,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611891921457",
+      "bytes": 507540,
+      "sha256": "0e2c2e6732c0d24a63d3392e0b56782fcfbc28fc79ee284a487813986c3c8743"
+    },
+    {
+      "relative_path": "smart_tv/Subject4/inertial_sub4_tv2.csv",
+      "subject": "Subject4",
+      "box_file_id": 611886487921,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611886487921",
+      "bytes": 508139,
+      "sha256": "fdac0eaeeb502ce1d144fbc1d51d172c3567b597303063cb0e023814507c39c9"
+    },
+    {
+      "relative_path": "smart_tv/Subject4/inertial_sub4_tv3.csv",
+      "subject": "Subject4",
+      "box_file_id": 611887942338,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887942338",
+      "bytes": 506414,
+      "sha256": "e8bc7e0f8b8ed85a700a2a2d2fffd2046c1be007a312ef95a3fabc4e64566593"
+    },
+    {
+      "relative_path": "smart_tv/Subject4/inertial_sub4_tv4.csv",
+      "subject": "Subject4",
+      "box_file_id": 611886604407,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611886604407",
+      "bytes": 506666,
+      "sha256": "509132295eaf525db97a39759f9e7a15589dc1af0638df9247aa35b338df3020"
+    },
+    {
+      "relative_path": "smart_tv/Subject4/inertial_sub4_tv5.csv",
+      "subject": "Subject4",
+      "box_file_id": 611870446175,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611870446175",
+      "bytes": 506335,
+      "sha256": "13547601be97180db0ebe07bdc2c7834451f5d3adcdb752c205c329d97ec81d9"
+    },
+    {
+      "relative_path": "smart_tv/Subject4/inertial_sub4_tv6.csv",
+      "subject": "Subject4",
+      "box_file_id": 611869815468,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611869815468",
+      "bytes": 505379,
+      "sha256": "0983ba6854323c026df42fcb847a4962217f9d42d7e1bafc3ea760a0164f49fd"
+    },
+    {
+      "relative_path": "smart_tv/Subject4/inertial_sub4_tv7.csv",
+      "subject": "Subject4",
+      "box_file_id": 611888160368,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888160368",
+      "bytes": 507751,
+      "sha256": "5ff433a1d12598787e56df862ef712841bdbf656aaa7850f2eb66a27fa172692"
+    },
+    {
+      "relative_path": "smart_tv/Subject4/inertial_sub4_tv8.csv",
+      "subject": "Subject4",
+      "box_file_id": 611890368000,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611890368000",
+      "bytes": 507257,
+      "sha256": "826f86d4cedd186765a8ba0b5e45cef782f6b9075c52e52753fdeaccb32602d4"
+    },
+    {
+      "relative_path": "smart_tv/Subject4/inertial_sub4_tv9.csv",
+      "subject": "Subject4",
+      "box_file_id": 611873785393,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611873785393",
+      "bytes": 507704,
+      "sha256": "26a08feedfd1f8b2b5e3ef0360a428f77f0e65e1c95679eba7e0709af1052bf4"
+    },
+    {
+      "relative_path": "smart_tv/Subject5/ActionOfInterestTVSubject5.xlsx",
+      "subject": "Subject5",
+      "box_file_id": 580679442331,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_580679442331",
+      "bytes": 11701,
+      "sha256": "7b643caba4c9dad3cdb120e6a178412c288cfb3f93539202349a0db039634b01"
+    },
+    {
+      "relative_path": "smart_tv/Subject5/inertial_sub5_tv1.csv",
+      "subject": "Subject5",
+      "box_file_id": 611884236677,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611884236677",
+      "bytes": 506315,
+      "sha256": "b88cb82edd7c2c23c2b465f8fe7b94fe69d226fc91843d27a1ce4eb936147828"
+    },
+    {
+      "relative_path": "smart_tv/Subject5/inertial_sub5_tv10.csv",
+      "subject": "Subject5",
+      "box_file_id": 611892417067,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611892417067",
+      "bytes": 505867,
+      "sha256": "5f348ba062d829d4abe66f5c886676e335863dd1cfe9743a217873ab4f636691"
+    },
+    {
+      "relative_path": "smart_tv/Subject5/inertial_sub5_tv2.csv",
+      "subject": "Subject5",
+      "box_file_id": 611886399042,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611886399042",
+      "bytes": 506353,
+      "sha256": "4836afe1b8a4e412e32587aa6c52f33a0212dca4a81847e9a8793a7124549efb"
+    },
+    {
+      "relative_path": "smart_tv/Subject5/inertial_sub5_tv3.csv",
+      "subject": "Subject5",
+      "box_file_id": 611887866857,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887866857",
+      "bytes": 506615,
+      "sha256": "2ef7164961b693893c9abf04bdb8b64923f0b28ee29cfae8890d41a008f0db9f"
+    },
+    {
+      "relative_path": "smart_tv/Subject5/inertial_sub5_tv4.csv",
+      "subject": "Subject5",
+      "box_file_id": 611887341623,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887341623",
+      "bytes": 506515,
+      "sha256": "fb618b83c5fd0eb4f028dba9a5e21b12054dd38fcb74f5a8a2eac85682e33ef8"
+    },
+    {
+      "relative_path": "smart_tv/Subject5/inertial_sub5_tv5.csv",
+      "subject": "Subject5",
+      "box_file_id": 611885721959,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611885721959",
+      "bytes": 506618,
+      "sha256": "d771c020adda9b9155feb63b635153e2deeb244afdeee4275a460d9fc57cf998"
+    },
+    {
+      "relative_path": "smart_tv/Subject5/inertial_sub5_tv6.csv",
+      "subject": "Subject5",
+      "box_file_id": 611869885534,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611869885534",
+      "bytes": 506780,
+      "sha256": "a3ca0c03855c3aeb97de079d3bce65c7db68cd8e5c06ad82a8a656ad1024eeaa"
+    },
+    {
+      "relative_path": "smart_tv/Subject5/inertial_sub5_tv7.csv",
+      "subject": "Subject5",
+      "box_file_id": 611885930614,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611885930614",
+      "bytes": 505970,
+      "sha256": "035d0820928802023d76431a72a02610f8eda32cdc104526c76420ed603f170f"
+    },
+    {
+      "relative_path": "smart_tv/Subject5/inertial_sub5_tv8.csv",
+      "subject": "Subject5",
+      "box_file_id": 611887408662,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887408662",
+      "bytes": 505947,
+      "sha256": "5d5e5859ffdb098f620087684fa965687fc1541eda9c51f8f8475d89f70ae1c6"
+    },
+    {
+      "relative_path": "smart_tv/Subject5/inertial_sub5_tv9.csv",
+      "subject": "Subject5",
+      "box_file_id": 611888439667,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888439667",
+      "bytes": 505943,
+      "sha256": "f5a650b6548b3461c18b1c61987f4e455a2b0151b0ca0c28ba931ae8b6be4d18"
+    },
+    {
+      "relative_path": "smart_tv/Subject6/ActionOfInterestTVSubject6.xlsx",
+      "subject": "Subject6",
+      "box_file_id": 580647146650,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_580647146650",
+      "bytes": 11538,
+      "sha256": "9553fdff1dc014fe1f0e9cda14feb3cb1c3e619f2377604541e8f3578f649d4c"
+    },
+    {
+      "relative_path": "smart_tv/Subject6/inertial_sub6_tv1.csv",
+      "subject": "Subject6",
+      "box_file_id": 611869822886,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611869822886",
+      "bytes": 507595,
+      "sha256": "3f6ce3042b83ee7ba23d19ae48e2c13b09df4e5471bb73d96aa58bf722ab8824"
+    },
+    {
+      "relative_path": "smart_tv/Subject6/inertial_sub6_tv10.csv",
+      "subject": "Subject6",
+      "box_file_id": 611885860490,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611885860490",
+      "bytes": 505823,
+      "sha256": "8c03cfd1e7ec062e44c1989a6a41f454e77ae4a21cda2e73cdcf63c51b44f7f4"
+    },
+    {
+      "relative_path": "smart_tv/Subject6/inertial_sub6_tv2.csv",
+      "subject": "Subject6",
+      "box_file_id": 611888082589,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888082589",
+      "bytes": 507107,
+      "sha256": "92691cda7457720cfd078501931a5d2328308b2ba4e694ebcfd59264e5b6565d"
+    },
+    {
+      "relative_path": "smart_tv/Subject6/inertial_sub6_tv3.csv",
+      "subject": "Subject6",
+      "box_file_id": 611887828039,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887828039",
+      "bytes": 506694,
+      "sha256": "1a4a43f59e62cf711f75769b9f01b78f9a0495ec0138eaa336211d3dcbf507f5"
+    },
+    {
+      "relative_path": "smart_tv/Subject6/inertial_sub6_tv4.csv",
+      "subject": "Subject6",
+      "box_file_id": 611885617992,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611885617992",
+      "bytes": 506839,
+      "sha256": "e3022d713c951b0ddf21809379568e0dfc90d015dbcd4068c3b79d2f5838ad31"
+    },
+    {
+      "relative_path": "smart_tv/Subject6/inertial_sub6_tv5.csv",
+      "subject": "Subject6",
+      "box_file_id": 611869883838,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611869883838",
+      "bytes": 507194,
+      "sha256": "72d2168b48516831251cfdeadc6ead230e381452d067335e2674659231052ace"
+    },
+    {
+      "relative_path": "smart_tv/Subject6/inertial_sub6_tv6.csv",
+      "subject": "Subject6",
+      "box_file_id": 611873132527,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611873132527",
+      "bytes": 506016,
+      "sha256": "6279d1c6bd7b6099460dd5944be099b157884e76dda5eec900671013c514fb5b"
+    },
+    {
+      "relative_path": "smart_tv/Subject6/inertial_sub6_tv7.csv",
+      "subject": "Subject6",
+      "box_file_id": 611885924145,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611885924145",
+      "bytes": 505950,
+      "sha256": "de6cbbca4be775054d46ddad8db5a56634c80bc25d52007b0d14d55fef98e1bf"
+    },
+    {
+      "relative_path": "smart_tv/Subject6/inertial_sub6_tv8.csv",
+      "subject": "Subject6",
+      "box_file_id": 611888000337,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888000337",
+      "bytes": 505951,
+      "sha256": "96feb6f2e5839207526e438e14ca35efe18ce8070cae3f7c3edb88233ce1bb8b"
+    },
+    {
+      "relative_path": "smart_tv/Subject6/inertial_sub6_tv9.csv",
+      "subject": "Subject6",
+      "box_file_id": 611886102987,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611886102987",
+      "bytes": 505665,
+      "sha256": "4c70825e481d06891570d30a734eeeb37eb60e3e299d91d98d9ae70a1575027f"
+    },
+    {
+      "relative_path": "smart_tv/Subject7/ActionOfInterestTVSubject7.xlsx",
+      "subject": "Subject7",
+      "box_file_id": 580695230243,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_580695230243",
+      "bytes": 11834,
+      "sha256": "5622ecf92d88b050e23416debf686413fb452bfe1055d5e2bee2e875ab397809"
+    },
+    {
+      "relative_path": "smart_tv/Subject7/inertial_sub7_tv1.csv",
+      "subject": "Subject7",
+      "box_file_id": 611887832777,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887832777",
+      "bytes": 508023,
+      "sha256": "f7965d52aacdbb60848860252f7312c324cb30bc8539ab7a6fef91d6ef9a4f97"
+    },
+    {
+      "relative_path": "smart_tv/Subject7/inertial_sub7_tv10.csv",
+      "subject": "Subject7",
+      "box_file_id": 611885506383,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611885506383",
+      "bytes": 504342,
+      "sha256": "71217d836c22a6d663756c25585f5cd58f10b2a68dde9f894dcfb2e7f2a996e7"
+    },
+    {
+      "relative_path": "smart_tv/Subject7/inertial_sub7_tv2.csv",
+      "subject": "Subject7",
+      "box_file_id": 611894755282,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611894755282",
+      "bytes": 505275,
+      "sha256": "11daacbf027858926c58a79799062d83211cfd51d3cd31fb5c43eafdae2c933b"
+    },
+    {
+      "relative_path": "smart_tv/Subject7/inertial_sub7_tv3.csv",
+      "subject": "Subject7",
+      "box_file_id": 611889120823,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611889120823",
+      "bytes": 504810,
+      "sha256": "491a70bb277f886a8c12dffa6bd269430e195d4f913ea23f3aa5117ce0db2f5e"
+    },
+    {
+      "relative_path": "smart_tv/Subject7/inertial_sub7_tv4.csv",
+      "subject": "Subject7",
+      "box_file_id": 611888252234,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888252234",
+      "bytes": 505640,
+      "sha256": "f9d216f72f914e75f13bc35254ca2a3db403731a034da3014d200a627a81f406"
+    },
+    {
+      "relative_path": "smart_tv/Subject7/inertial_sub7_tv5.csv",
+      "subject": "Subject7",
+      "box_file_id": 611870128602,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611870128602",
+      "bytes": 505798,
+      "sha256": "b446210818a1a9639998f3a0511f548f1506c0da5caef170aa1bd256548dc370"
+    },
+    {
+      "relative_path": "smart_tv/Subject7/inertial_sub7_tv6.csv",
+      "subject": "Subject7",
+      "box_file_id": 611887899639,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887899639",
+      "bytes": 505754,
+      "sha256": "854293b2f3072464f4de972c8a7002809ca1dff3e6c098cef8bd4ab699031437"
+    },
+    {
+      "relative_path": "smart_tv/Subject7/inertial_sub7_tv7.csv",
+      "subject": "Subject7",
+      "box_file_id": 611886331707,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611886331707",
+      "bytes": 505192,
+      "sha256": "d5cea69aa6323dd3a99e1e75d98041a9dd307e7c680361479cddc33f6345c910"
+    },
+    {
+      "relative_path": "smart_tv/Subject7/inertial_sub7_tv8.csv",
+      "subject": "Subject7",
+      "box_file_id": 611891996568,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611891996568",
+      "bytes": 504709,
+      "sha256": "b5e9324b0a44dc6d303c51835184da88df615749fc215738627a50d2d5a48c45"
+    },
+    {
+      "relative_path": "smart_tv/Subject7/inertial_sub7_tv9.csv",
+      "subject": "Subject7",
+      "box_file_id": 611893401409,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611893401409",
+      "bytes": 506056,
+      "sha256": "34116b53ab1433f63d83aa32bfac725d611b633deebdfc56460b54bbb5c781ad"
+    },
+    {
+      "relative_path": "smart_tv/Subject8/ActionOfInterestTVSubject8.xlsx",
+      "subject": "Subject8",
+      "box_file_id": 580690985420,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_580690985420",
+      "bytes": 12294,
+      "sha256": "770e89eb2506550ecd6e7f6496c2d7ed3a5ce4943f5ea14489adf2c672957ce6"
+    },
+    {
+      "relative_path": "smart_tv/Subject8/inertial_sub8_tv1.csv",
+      "subject": "Subject8",
+      "box_file_id": 611888346015,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888346015",
+      "bytes": 518196,
+      "sha256": "c422a26027880c985433e45540ebfc7ea51c56d4391caa1b6822a52a3ae5cabd"
+    },
+    {
+      "relative_path": "smart_tv/Subject8/inertial_sub8_tv10.csv",
+      "subject": "Subject8",
+      "box_file_id": 611886300237,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611886300237",
+      "bytes": 512014,
+      "sha256": "728c66534f043eee27381e78140fcba6fe2338569242ca73c3a9ffc1b7c08f95"
+    },
+    {
+      "relative_path": "smart_tv/Subject8/inertial_sub8_tv2.csv",
+      "subject": "Subject8",
+      "box_file_id": 611887161112,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887161112",
+      "bytes": 505490,
+      "sha256": "055a2483e44d9aa273df7ff69ba3e0fc94ac9adecbc07619a1204d0da119a9b8"
+    },
+    {
+      "relative_path": "smart_tv/Subject8/inertial_sub8_tv3.csv",
+      "subject": "Subject8",
+      "box_file_id": 611892511537,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611892511537",
+      "bytes": 506766,
+      "sha256": "ab316d28c510a2f3e03aa5c29f697c936de5520b8131f9c07b18592590397381"
+    },
+    {
+      "relative_path": "smart_tv/Subject8/inertial_sub8_tv4.csv",
+      "subject": "Subject8",
+      "box_file_id": 611888147041,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888147041",
+      "bytes": 508038,
+      "sha256": "464646176ccd93c6f2f9cd5950d5a3d484031347b1defd1b971b8d51091d2f65"
+    },
+    {
+      "relative_path": "smart_tv/Subject8/inertial_sub8_tv5.csv",
+      "subject": "Subject8",
+      "box_file_id": 611889787149,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611889787149",
+      "bytes": 505711,
+      "sha256": "f30867c8ef6330b839354ae311c745a66c5251a1ab8cfed36d34e56cd360b995"
+    },
+    {
+      "relative_path": "smart_tv/Subject8/inertial_sub8_tv6.csv",
+      "subject": "Subject8",
+      "box_file_id": 611888296896,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888296896",
+      "bytes": 505200,
+      "sha256": "256dbf93bac8edd52fb3b85f611a2b8050793d0f4f2ef56733b8e2347139dff0"
+    },
+    {
+      "relative_path": "smart_tv/Subject8/inertial_sub8_tv7.csv",
+      "subject": "Subject8",
+      "box_file_id": 611886788781,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611886788781",
+      "bytes": 505351,
+      "sha256": "790540d194bcd4b3c3c68c097e5c01ec31835396780dcd1ad76ad067bf8740f3"
+    },
+    {
+      "relative_path": "smart_tv/Subject8/inertial_sub8_tv8.csv",
+      "subject": "Subject8",
+      "box_file_id": 611892445537,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611892445537",
+      "bytes": 505262,
+      "sha256": "a90ecc9f8b2b1eed7bf04e3b7df17ead1690f49c0c822eadaa129a80ce559ed1"
+    },
+    {
+      "relative_path": "smart_tv/Subject8/inertial_sub8_tv9.csv",
+      "subject": "Subject8",
+      "box_file_id": 611888515568,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888515568",
+      "bytes": 512245,
+      "sha256": "1b408592b1a1661dc213a8e5569c06b5fbd851e41f5f504e9c2035e68bcd0421"
+    },
+    {
+      "relative_path": "smart_tv/Subject9/ActionOfInterestTVSubject9.xlsx",
+      "subject": "Subject9",
+      "box_file_id": 580690429708,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_580690429708",
+      "bytes": 12406,
+      "sha256": "9760a18a4404fca854a6181fb49094f5dddad3b64651ece9162958af731f6d36"
+    },
+    {
+      "relative_path": "smart_tv/Subject9/inertial_sub9_tv1.csv",
+      "subject": "Subject9",
+      "box_file_id": 611870367303,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611870367303",
+      "bytes": 506845,
+      "sha256": "0f2f56c85687ea78d97bbc1d0aa30e79cc79c189f37af40c8b6f11e7c9d88709"
+    },
+    {
+      "relative_path": "smart_tv/Subject9/inertial_sub9_tv10.csv",
+      "subject": "Subject9",
+      "box_file_id": 611888301899,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888301899",
+      "bytes": 504951,
+      "sha256": "5d81072892b647d7cd4ea52493666f40e96f2ba270d3295896b77028574bb92e"
+    },
+    {
+      "relative_path": "smart_tv/Subject9/inertial_sub9_tv2.csv",
+      "subject": "Subject9",
+      "box_file_id": 611898209487,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611898209487",
+      "bytes": 506268,
+      "sha256": "24f104dcbeb9d91aa33a12debab72b4af8f4ccc181d51029721ccf667d823281"
+    },
+    {
+      "relative_path": "smart_tv/Subject9/inertial_sub9_tv3.csv",
+      "subject": "Subject9",
+      "box_file_id": 611892521506,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611892521506",
+      "bytes": 505370,
+      "sha256": "f66f0ba5b9e91b8b21574e60764069dff547ec2c91a22e986a406311851cdefd"
+    },
+    {
+      "relative_path": "smart_tv/Subject9/inertial_sub9_tv4.csv",
+      "subject": "Subject9",
+      "box_file_id": 611891356210,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611891356210",
+      "bytes": 505284,
+      "sha256": "c2eae4f7c7449de985fbd3bdc4ab9d7d3013cea6ac831cbe7dc70b5290b8f6ef"
+    },
+    {
+      "relative_path": "smart_tv/Subject9/inertial_sub9_tv5.csv",
+      "subject": "Subject9",
+      "box_file_id": 611888206120,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888206120",
+      "bytes": 504652,
+      "sha256": "8460bb76b98acfaf2b69a08176ed72487d2f01280844e1bbe3b2713f2c31d127"
+    },
+    {
+      "relative_path": "smart_tv/Subject9/inertial_sub9_tv6.csv",
+      "subject": "Subject9",
+      "box_file_id": 611887792340,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611887792340",
+      "bytes": 506113,
+      "sha256": "8c2d06fe881e4b2c511b78d730ad8f7466438323d51db5e5538dfcdb44f2b217"
+    },
+    {
+      "relative_path": "smart_tv/Subject9/inertial_sub9_tv7.csv",
+      "subject": "Subject9",
+      "box_file_id": 611884654277,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611884654277",
+      "bytes": 505485,
+      "sha256": "8d60cea8c250fd6f81fd30d7be0deb720867f6839cb1a06424f52e56619f71a9"
+    },
+    {
+      "relative_path": "smart_tv/Subject9/inertial_sub9_tv8.csv",
+      "subject": "Subject9",
+      "box_file_id": 611873087818,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611873087818",
+      "bytes": 504961,
+      "sha256": "4d17c37a936a88b6b51cd3ed057bcd9553a65e393439f9324ee8f40d583176a5"
+    },
+    {
+      "relative_path": "smart_tv/Subject9/inertial_sub9_tv9.csv",
+      "subject": "Subject9",
+      "box_file_id": 611888512382,
+      "source_url": "https://utdallas.app.box.com/index.php?rm=box_download_shared_file&shared_name=4zwus5h4khsxpullnm45o59xlfpba6a0&file_id=f_611888512382",
+      "bytes": 505071,
+      "sha256": "0e10e82cc36d625b8c433d29b09ddfd4329744e812393e0010e83bd4d609e35e"
+    }
+  ],
+  "total_bytes": 67413661
+}

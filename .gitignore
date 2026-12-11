@@ -1,0 +1,12 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.egg-info/
+.DS_Store
+results/
+data/ecg/
+data/cmhad/*
+!data/cmhad/manifest.json
+data/motion/*.csv
+build/
+dist/

@@ -1,0 +1,12 @@
+[
+  {
+    "file": "bike _accm.csv",
+    "source": "https://raw.githubusercontent.com/Intelligent-Systems-Phystech/Kurdyukova-BS-Thesis/master/code/data/bike%20_accm.csv",
+    "sha256": "d4dc6777b834dcbb310812ab46948c7921f6f0f499efa99197e1cc27369cce65"
+  },
+  {
+    "file": "squats_accm.csv",
+    "source": "https://raw.githubusercontent.com/Intelligent-Systems-Phystech/Kurdyukova-BS-Thesis/master/code/data/squats_accm.csv",
+    "sha256": "f83cbe52e9549e124c5fc776e340900ada736e26f6c3f97658a6d4f9eff57aa7"
+  }
+]
